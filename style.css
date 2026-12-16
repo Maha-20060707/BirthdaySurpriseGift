@@ -1,5 +1,14 @@
-body {
+* {
     margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    min-height: 100%;
+}
+
+body {
     min-height: 100vh;
     background: linear-gradient(
         135deg,
@@ -7,14 +16,63 @@ body {
         #ff69b4,
         #dda0dd
     );
-    background-repeat: no-repeat;
-    background-size: cover;
-    background-attachment: fixed;
 
     font-family: Arial, sans-serif;
-    text-align: center;
-    padding: 30px 15px;
-    box-sizing: border-box;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
 }
 
+.container {
+    background: rgba(255, 255, 255, 0.85);
+    padding: 35px 20px;
+    border-radius: 25px;
+    text-align: center;
+    width: 100%;
+    max-width: 550px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+h1 {
+    color: #ff1493;
+    margin-bottom: 25px;
+    font-size: 30px;
+}
+
+h2 {
+    color: #c71585;
+    margin: 20px 0;
+}
+
+p {
+    color: #555;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+button {
+    background: #ff1493;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 30px;
+    font-size: 17px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+button:hover {
+    background: #c71585;
+}
+
+#surprise {
+    color: #ff1493;
+    font-size: 20px;
+    margin-top: 25px;
+    line-height: 1.5;
+}
 
